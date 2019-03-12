@@ -1,6 +1,6 @@
 Welcome to the code-samples wiki!
 
-_ Note: This project was impacted by my trying to move to AndroidX libs. _
+_Note: This project was impacted by my trying to move to AndroidX libs._
 
 ## 1. login code
 
