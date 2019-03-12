@@ -5,7 +5,7 @@ _Note: This project was impacted by my trying to move to AndroidX libs._
 ## 1. login code
 
 The code under the login package is a very basic example of an activity with a presenter.
-This code contains no injection or 3rd party libs. Only a fragment, interface and presenter.1
+This code contains no injection or 3rd party libs. Only a fragment, interface and plain java presenter.
 
 ![](https://github.com/bordercitycoder/code_samples/blob/master/wiki_images/login_code.png?raw=true)
 
