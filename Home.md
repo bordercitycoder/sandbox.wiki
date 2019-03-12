@@ -1,6 +1,6 @@
 Welcome to the code-samples wiki!
 
-_Note: This project was impacted by my trying to move to AndroidX libs._
+_Note: This project was impacted by my trying to move to AndroidX libs. I had issues with the Android jetifier and Butterknife. Everything is building now. I'm currently using Android Studio Canary 3.5_
 
 ## 1. login code
 
