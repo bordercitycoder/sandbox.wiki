@@ -10,13 +10,6 @@ This code contains no injection or 3rd party libs. Only a fragment, interface an
 ![](https://github.com/bordercitycoder/code_samples/blob/master/wiki_images/login_code.png?raw=true)
 
 
-![](https://github.com/bordercitycoder/code_samples/blob/master/wiki_images/login.gif?raw=true)
-
-
-
-
-
-
 ## 2. member_list code
 
 This code is my first attempt at using Android ViewModel class and MVVM paradigm.  Again very basic.  No tests just yet.  I have not used DataBinding yet. 
@@ -28,6 +21,8 @@ After the call I just show the three rows in a Recycler View on a Fragment. I'm 
 My hope is that DataBinding will help in moving some responsibilities or logic out of the Fragment.  When using MVP I try to keep all logic in the Presenter and make calls back to the View.  The View would just do Android Framework calls.  With the Member list code, I have some IF logic in the view for showing and hiding ui views. I would like to get that out. 
 
 ![](https://github.com/bordercitycoder/code_samples/blob/master/wiki_images/MemberListMvvM.png?raw=true)
+
+![](https://github.com/bordercitycoder/code_samples/blob/master/wiki_images/login.gif?raw=true)
 
 
 
